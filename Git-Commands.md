@@ -25,3 +25,6 @@
 `git push origin master` : pushes the last commit to the master branch on the remote server
 
 
+Sometimes there is an error about git not being able to read the username when trying to push to the remote branch; check out this link: http://stackoverflow.com/a/22852314
+TL;DR the link: `git remote add origin https://{username}:{password}@github.com/{username}/project.git` is the quickest fix for this issue.
+
