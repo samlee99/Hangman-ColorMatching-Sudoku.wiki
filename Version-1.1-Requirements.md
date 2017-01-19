@@ -31,6 +31,8 @@ back to the function buttons screen.
 
 7) Must display current time and date (it should update each second).
 
+### Version 1.0 Game ###
+
 8) For this game a random word will be selected from the following list (abstract, cemetery, nurse,
 pharmacy, climbing). A typical graphic for a game of “hangman” is displayed with a number of
 lines beneath it corresponding to the number of characters from the selected word. The user
@@ -49,7 +51,9 @@ possible. After six incorrect guesses or once the user has correctly guessed the
 user clicks “Skip” to skip the game, the display will change to the following (If the user decided
 to skip the game, then their score should be 0).
 
+### Version 1.1 Game ###
 
+![How game 2 looks](https://github.com/samlee99/cs245-project/blob/master/images/v1_1_Req.png)
 
 9) For this game the name of a color will randomly be given, for example Green, from the following
 list (Red, Yellow, Green, Blue, and Purple). The text will be randomly colored of the five colors
