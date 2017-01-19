@@ -1,6 +1,6 @@
 `git init` : initializes a folder for git work
 
-`git config --global user.name "<username>"` : sets up git to use a specific username ( https://help.github.com/articles/setting-your-email-in-git/ )
+`git config --global user.name "<username>"` : sets up git to use a specific username 
 
 `git config --global user.email "<email>"` : sets up git to use a specific email. Github uses this to properly track commits, make sure this is your primary email on github ( https://help.github.com/articles/setting-your-email-in-git/ )
 
